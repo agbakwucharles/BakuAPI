@@ -5,10 +5,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 
 /** Advisories that were looked at and do not affect BakuAPI, with the reason. */
-const ACCEPTED = {
-  "GHSA-hrxw-jjj6-2g2j": "DOMPurify in Monaco: needs SAFE_FOR_TEMPLATES, which Monaco does not use",
-  "GHSA-qm7q-q8h9-jg8q": "DOMPurify in Monaco: needs SAFE_FOR_TEMPLATES, which Monaco does not use",
-};
+const ACCEPTED = {};
 
 const shipped = new Map();
 const visit = (name, from) => {

@@ -30,6 +30,10 @@
     "tailwind-merge": "^3.7.3",
     "zustand": "^5.1.1"
   },
+  "//resolutions": "monaco-editor pins a DOMPurify release with known flaws.",
+  "resolutions": {
+    "dompurify": "^3.5.2"
+  },
   "devDependencies": {
     "@eslint/js": "^10.0.0",
     "@tailwindcss/vite": "^4.3.5",

@@ -41,7 +41,7 @@ The code of all three crates also passes the compiler's checks for Linux and Win
 
 ## Dependencies
 
-No known vulnerability affects BakuAPI. Two advisories for the DOMPurify copy inside Monaco concern an option that Monaco does not use. `scripts/advisories.mjs` lists them. The Rust crates `chrono`, `zvariant`, `zvariant_derive` and `zbus_names` work but are marked as unmaintained. The last three come with the Linux credential store.
+`scripts/advisories.mjs` finds no known vulnerability in the packages that ship with the app. Monaco pins an older DOMPurify, so `package.json` replaces it with a fixed release. The Rust crates `chrono`, `zvariant`, `zvariant_derive` and `zbus_names` work but are marked as unmaintained. The last three come with the Linux credential store.
 
 ## Remaining work
 
