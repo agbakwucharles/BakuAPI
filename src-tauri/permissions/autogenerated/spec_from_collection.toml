@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-spec-from-collection"
+description = "Enables the spec_from_collection command without any pre-configured scope."
+commands.allow = ["spec_from_collection"]
+
+[[permission]]
+identifier = "deny-spec-from-collection"
+description = "Denies the spec_from_collection command without any pre-configured scope."
+commands.deny = ["spec_from_collection"]

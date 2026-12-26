@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-scripts-approve"
+description = "Enables the scripts_approve command without any pre-configured scope."
+commands.allow = ["scripts_approve"]
+
+[[permission]]
+identifier = "deny-scripts-approve"
+description = "Denies the scripts_approve command without any pre-configured scope."
+commands.deny = ["scripts_approve"]

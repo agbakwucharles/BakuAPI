@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-grpc-describe"
+description = "Enables the grpc_describe command without any pre-configured scope."
+commands.allow = ["grpc_describe"]
+
+[[permission]]
+identifier = "deny-grpc-describe"
+description = "Denies the grpc_describe command without any pre-configured scope."
+commands.deny = ["grpc_describe"]

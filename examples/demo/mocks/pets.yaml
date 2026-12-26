@@ -1,0 +1,35 @@
+id: demo-mock
+name: Pets
+port: 4010
+routes:
+- method: GET
+  path: /pets/:id
+  responses:
+  - when:
+    - part: path
+      name: id
+      value: '404'
+    status: 404
+    headers:
+    - name: content-type
+      value: application/json
+    body: '{"error": "There is no such pet"}'
+  - status: 200
+    headers:
+    - name: content-type
+      value: application/json
+    body: '{"id": 1, "name": "Rex", "tags": ["dog", "good"]}'
+- method: POST
+  path: /pets
+  responses:
+  - when:
+    - part: header
+      name: authorization
+      op: matches
+      value: ^Bearer .+
+    status: 201
+    headers:
+    - name: content-type
+      value: application/json
+    body: '{"id": 2, "name": "Mia"}'
+  - status: 401

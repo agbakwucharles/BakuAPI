@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-mocks-running"
+description = "Enables the mocks_running command without any pre-configured scope."
+commands.allow = ["mocks_running"]
+
+[[permission]]
+identifier = "deny-mocks-running"
+description = "Denies the mocks_running command without any pre-configured scope."
+commands.deny = ["mocks_running"]

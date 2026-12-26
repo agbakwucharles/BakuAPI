@@ -1,0 +1,4 @@
+format: bakuapi/1
+id: demo
+name: Demo
+description: A workspace that tests its own mock server. It contacts nothing but this computer.

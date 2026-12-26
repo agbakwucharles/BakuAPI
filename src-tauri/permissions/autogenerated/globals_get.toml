@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-globals-get"
+description = "Enables the globals_get command without any pre-configured scope."
+commands.allow = ["globals_get"]
+
+[[permission]]
+identifier = "deny-globals-get"
+description = "Denies the globals_get command without any pre-configured scope."
+commands.deny = ["globals_get"]

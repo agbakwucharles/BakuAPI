@@ -1,0 +1,18 @@
+id: demo-find
+name: Find a pet
+order: 2
+kind: http
+method: GET
+url: '{{base}}/pets/{{pet}}'
+tests:
+- subject: status
+  op: equals
+  expected: '200'
+- subject: json
+  path: $.name
+  op: equals
+  expected: Rex
+- subject: json
+  path: $.tags
+  op: has_length
+  expected: '2'

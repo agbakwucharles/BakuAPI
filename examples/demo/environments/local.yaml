@@ -1,0 +1,9 @@
+id: demo-local
+name: Local
+kind: local
+variables:
+- name: base
+  value: http://127.0.0.1:4010
+- name: token
+  secret: true
+  description: Any value works, the mock server only checks that one is sent

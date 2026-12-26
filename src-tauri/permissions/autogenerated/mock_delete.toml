@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-mock-delete"
+description = "Enables the mock_delete command without any pre-configured scope."
+commands.allow = ["mock_delete"]
+
+[[permission]]
+identifier = "deny-mock-delete"
+description = "Denies the mock_delete command without any pre-configured scope."
+commands.deny = ["mock_delete"]

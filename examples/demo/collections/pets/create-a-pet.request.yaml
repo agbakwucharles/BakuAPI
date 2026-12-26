@@ -1,0 +1,22 @@
+id: demo-create
+name: Create a pet
+order: 1
+kind: http
+method: POST
+url: '{{base}}/pets'
+body:
+  type: json
+  text: '{"name": "Mia", "key": "{{$uuid}}"}'
+auth:
+  type: bearer
+  token: '{{token}}'
+scripts:
+  after: |
+    baku.test("the new pet has an id", () => {
+      baku.expect(baku.response.json().id).toBeGreaterThan(0);
+    });
+    baku.variables.set("pet", baku.response.json().id);
+tests:
+- subject: status
+  op: equals
+  expected: '201'

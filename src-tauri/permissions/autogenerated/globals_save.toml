@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-globals-save"
+description = "Enables the globals_save command without any pre-configured scope."
+commands.allow = ["globals_save"]
+
+[[permission]]
+identifier = "deny-globals-save"
+description = "Denies the globals_save command without any pre-configured scope."
+commands.deny = ["globals_save"]

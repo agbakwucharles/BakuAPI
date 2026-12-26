@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-item-add"
+description = "Enables the item_add command without any pre-configured scope."
+commands.allow = ["item_add"]
+
+[[permission]]
+identifier = "deny-item-add"
+description = "Denies the item_add command without any pre-configured scope."
+commands.deny = ["item_add"]

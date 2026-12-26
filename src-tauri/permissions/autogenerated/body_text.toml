@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-body-text"
+description = "Enables the body_text command without any pre-configured scope."
+commands.allow = ["body_text"]
+
+[[permission]]
+identifier = "deny-body-text"
+description = "Denies the body_text command without any pre-configured scope."
+commands.deny = ["body_text"]

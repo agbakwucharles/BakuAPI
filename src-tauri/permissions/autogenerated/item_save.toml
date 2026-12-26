@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-item-save"
+description = "Enables the item_save command without any pre-configured scope."
+commands.allow = ["item_save"]
+
+[[permission]]
+identifier = "deny-item-save"
+description = "Denies the item_save command without any pre-configured scope."
+commands.deny = ["item_save"]
