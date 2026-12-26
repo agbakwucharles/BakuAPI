@@ -43,7 +43,7 @@ mime_guess = "2"
 percent-encoding = "2.3"
 prost = "0.14"
 prost-reflect = { version = "0.16", features = ["serde"] }
-protox = "0.9"
+protox = "0.10"
 quick-xml = "0.43"
 reqwest = { version = "0.13", default-features = false, features = ["rustls-no-provider", "http2", "stream", "multipart", "system-proxy", "socks"] }
 rquickjs = "0.15"
