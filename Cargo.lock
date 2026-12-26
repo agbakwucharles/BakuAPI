@@ -429,7 +429,7 @@ name = "bakuapi"
 version = "0.1.0"
 dependencies = [
  "bakuapi-core",
- "base64 0.22.1",
+ "base64 0.23.1",
  "chrono",
  "futures",
  "log",
@@ -466,7 +466,7 @@ version = "0.1.0"
 dependencies = [
  "async-compression",
  "axum",
- "base64 0.22.1",
+ "base64 0.23.1",
  "bytes",
  "chrono",
  "cookie_store",
