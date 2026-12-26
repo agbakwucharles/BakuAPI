@@ -17,15 +17,15 @@ On macOS 27 with Apple silicon:
 
 The Intel version also builds, and starts on this computer through Rosetta. It has not been run on an Intel Mac.
 
-The code of all three crates also passes the compiler's checks for Linux and Windows on x86-64. Nothing was linked or run for them.
+CI builds all three crates and runs the Rust tests on Linux, macOS and Windows (x86-64 for the first and last). It runs the end-to-end steps on Linux.
 
 ## Not verified
 
-- **Linux and Windows.** The app and its AppImage, DEB, RPM and NSIS packages have not been built or run. This includes the credential stores of both systems.
+- **Linux and Windows.** Nobody has used the app window there, and the AppImage, DEB, RPM and NSIS packages have not been built. This includes the credential stores of both systems.
 - **By hand in the packaged app:** choosing files and folders in system dialogs, signing in with OAuth through the system browser, and entering credentials that go to the Keychain. The code behind them has tests.
 - **Real services.** OAuth was tested against a local server, not against a commercial provider. gRPC was tested against small test servers.
 - **Postman, HAR and OpenAPI files from real projects.** Imports were tested with small examples.
-- **GitHub workflows.** Written, but never run.
+- **The release workflow.** Written, but never run. The CI workflow runs on every push.
 
 ## Known limitations
 
@@ -46,7 +46,7 @@ The code of all three crates also passes the compiler's checks for Linux and Win
 ## Remaining work
 
 1. Build and try the packages on Fedora, Ubuntu, Debian, Windows and, by hand, on macOS.
-2. Run the workflows once the repository is published.
+2. Run the release workflow and try its files.
 3. Try imports of large real collections and collect what the reports say.
 4. Sign and notarize releases.
 5. Consider HTTP/3, a proxy for WebSocket, more OAuth grants, and recording a mock from live traffic.

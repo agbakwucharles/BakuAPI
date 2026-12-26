@@ -18,7 +18,7 @@ BakuAPI is a desktop app for building, testing, mocking and documenting APIs: HT
 
 Everything stays on your computer. There is no account, no cloud service, no telemetry and no advertising. BakuAPI is open source under the [MIT license](LICENSE), by TechWithBaku.
 
-> **Status: 0.1, first release.** It has been run and tested on macOS (Apple silicon). The Linux and Windows versions have not been built or run yet. [docs/STATUS.md](docs/STATUS.md) lists exactly what has been verified.
+> **Status: 0.1, first release.** It has been run and tested on macOS (Apple silicon). On Linux and Windows, CI builds the code and runs the tests, but nobody has tried the app by hand. [docs/STATUS.md](docs/STATUS.md) lists exactly what has been verified.
 
 ## What it does
 
