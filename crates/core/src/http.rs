@@ -332,7 +332,8 @@ fn classify(e: &(dyn std::error::Error + 'static), trace: &Trace, url: Option<&U
                     return Error::new(ErrorKind::Connect, format!("{host} refused the connection"))
                         .hint("Is the server running, and is the port right?");
                 }
-                K::ConnectionReset | K::BrokenPipe => {
+                // Windows says "aborted" where others say "reset".
+                K::ConnectionReset | K::ConnectionAborted | K::BrokenPipe => {
                     return Error::new(ErrorKind::Connect, format!("{host} closed the connection before it answered"));
                 }
                 K::HostUnreachable | K::NetworkUnreachable => {
