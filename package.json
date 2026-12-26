@@ -19,7 +19,7 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "graphql": "^16.0.0",
-    "graphql-language-service": "^5.0.0",
+    "graphql-language-service": "^6.0.3",
     "lucide-react": "^1.96.0",
     "monaco-editor": "^0.58.0",
     "radix-ui": "^1.10.0",
