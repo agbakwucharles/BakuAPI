@@ -25,7 +25,7 @@ uuid.workspace = true
 chrono.workspace = true
 async-compression = { version = "0.4", features = ["tokio", "gzip", "brotli", "zstd", "zlib"] }
 axum = { version = "0.8", default-features = false, features = ["http1", "tokio"] }
-base64 = "0.22"
+base64 = "0.23"
 bytes = "1"
 cookie_store = { version = "0.22", default-features = false }
 csv = "1.4"
