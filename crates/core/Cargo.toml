@@ -37,7 +37,7 @@ http-body-util = "0.1"
 hyper = "1"
 hyper-rustls = { version = "0.27", default-features = false, features = ["http2", "aws-lc-rs"] }
 hyper-util = { version = "0.1", features = ["client-legacy", "http2", "tokio"] }
-jsonschema = { version = "0.67", default-features = false }
+jsonschema = { version = "0.68", default-features = false }
 keyring = { version = "4.2", optional = true }
 mime_guess = "2"
 percent-encoding = "2.3"
